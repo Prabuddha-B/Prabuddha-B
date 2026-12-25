@@ -1,15 +1,17 @@
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7A0C1E,100:D4A017&height=120&section=header" alt="" />
+
 # Hello, I'm Prabuddha Bandara
 
 ### Computer Science Undergraduate | Enterprise Software Engineering Enthusiast 
 
 I am a Computer Science (Honours) undergraduate at the **University of Peradeniya** with a strong passion for enterprise software engineering, backend systems, workflow automation, AI-driven technologies, and scalable application architecture.
 
-Beyond technology, I bring a unique blend of discipline, leadership, and creativity through my background in competitive Karate and music. As a national-level Black Belt athlete and a Visharad musician, I approach software engineering with focus, resilience, and continuous self-improvement.
+Beyond technology, I am a national-level Black Belt Karate athlete and a Visharad musician. I combine the precision of martial arts, the creativity of music, and the logic of software engineering to solve complex problems and build impactful systems.
 
 ---
-# 🛠️ Tech Stack
+## 🛠️ Tech Stack
 
-## 💻 Languages
+### 💻 Languages
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=c-sharp&logoColor=white)
@@ -18,7 +20,7 @@ Beyond technology, I bring a unique blend of discipline, leadership, and creativ
 
 ---
 
-## ⚙️ Backend & Frameworks
+### ⚙️ Backend & Frameworks
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge)
 ![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
@@ -26,7 +28,7 @@ Beyond technology, I bring a unique blend of discipline, leadership, and creativ
 
 ---
 
-## 🌐 Frontend
+### 🌐 Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge)
@@ -34,7 +36,7 @@ Beyond technology, I bring a unique blend of discipline, leadership, and creativ
 
 ---
 
-## 🗄️ Database & Tools
+### 🗄️ Database & Tools
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -43,9 +45,8 @@ Beyond technology, I bring a unique blend of discipline, leadership, and creativ
 
 ---
 
----
 
-## 🤖 AI, Data Science & Computer Vision
+### 🤖 AI, Data Science & Computer Vision
 ![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
 ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
@@ -54,14 +55,25 @@ Beyond technology, I bring a unique blend of discipline, leadership, and creativ
 
 ---
 
-# 🌐 Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Prabuddha_Bandara-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/prabuddhabandara)
+## 🌐 Connect With Me
 
-📧 Email: ptb25803@gmail.com
+<div align="center">
 
----
+<p>Open to software engineering opportunities and collaboration.</p>
+<br />
 
-# ⚡ Fun Fact
+<a href="https://www.linkedin.com/in/prabuddhabandara"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://stackoverflow.com/users/23877134/prabuddha-bandara"><img src="https://skillicons.dev/icons?i=stackoverflow&theme=dark" width="48" alt="Stack Overflow" /></a>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="mailto:ptb25803@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email" /></a>
 
-I combine the precision of martial arts, the creativity of music, and the logic of software engineering to solve complex problems and build impactful systems.
+<br />
+
+<sub><a href="https://www.linkedin.com/in/prabuddhabandara">LinkedIn</a> &nbsp;|&nbsp; <a href="https://stackoverflow.com/users/23877134/prabuddha-bandara">Stack Overflow</a> &nbsp;|&nbsp; <a href="mailto:ptb25803@gmail.com">ptb25803@gmail.com</a></sub>
+
+</div>
+
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7A0C1E,100:D4A017&height=120&section=footer" alt="" />
