@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="58" viewBox="0 0 440 58" role="img" aria-labelledby="name">
+  <title id="name">Prabuddha Bandara</title>
+  <style>
+    text { fill: #1f2328; font: 700 40px Arial, Helvetica, sans-serif; }
+    @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
+  </style>
+  <text x="220" y="43" text-anchor="middle">Prabuddha Bandara</text>
+</svg>
