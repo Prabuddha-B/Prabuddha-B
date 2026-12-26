@@ -106,6 +106,27 @@ Beyond technology, I am a national-level Black Belt Karate athlete and a Vishara
 
 <img width="100%" src="./assets/languages.svg" alt="Most used languages by code size across public repositories" />
 
+<!-- credly:start -->
+<img width="100%" src="./assets/credentials/heading.svg" alt="Certifications &amp; Credentials" />
+
+<p align="center">
+  <a href="https://www.credly.com/badges/d1947bb6-d2f6-4359-9530-6efe3a95b304/public_url"><img src="./assets/credentials/card-1.svg" width="48%" alt="Google AI Essentials V1" /></a>
+  <a href="https://www.credly.com/badges/f3007e15-33e6-435c-ba47-c65e21984e21/public_url"><img src="./assets/credentials/card-2.svg" width="48%" alt="Generative AI Essentials" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/cd065639-1cbb-4e9a-90e9-99ba49adc5a3/public_url"><img src="./assets/credentials/card-3.svg" width="48%" alt="Front-end Development with React V2" /></a>
+  <a href="https://www.credly.com/badges/19ab8180-1628-4704-bb6c-56a04fd195c7/public_url"><img src="./assets/credentials/card-4.svg" width="48%" alt="Intermediate Back-end Development: Node &amp; MongoDB" /></a>
+</p>
+
+<p align="center">
+  <a href="https://www.credly.com/badges/4ee8ff43-0bc2-4f6f-a509-053d0d88ab8f/public_url"><img src="./assets/credentials/card-5.svg" width="48%" alt="Google IT Support Professional Certificate(v.3)" /></a>
+  <a href="https://www.credly.com/badges/e3aabba7-2a20-4d44-b111-d1437ee66667/public_url"><img src="./assets/credentials/card-6.svg" width="48%" alt="Generative AI: Prompt Engineering" /></a>
+</p>
+
+<p align="center"><a href="https://www.credly.com/users/prabuddhab/badges">View all 11 credentials on Credly ↗</a></p>
+<!-- credly:end -->
+
 ---
 
 ## 🌐 Connect With Me
