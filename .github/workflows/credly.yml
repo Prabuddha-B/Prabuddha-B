@@ -1,0 +1,94 @@
+name: Credly credentials
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '37 4 * * *'
+  push:
+    branches: [main]
+    paths: ['.github/workflows/credly.yml']
+permissions:
+  contents: write
+concurrency: profile-credentials
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+      - name: Build six cards from public Credly badges
+        run: |
+          python3 - <<'PY'
+          import base64, json, re, subprocess, textwrap, uuid
+          from pathlib import Path
+          from urllib.parse import urlsplit
+          from html import escape
+          
+          profile = 'https://www.credly.com/users/prabuddhab'
+          def fetch(url):
+              host = urlsplit(url).hostname or ''
+              if not url.startswith('https://') or not (host.endswith('.credly.com') or host.endswith('.youracclaim.com')):
+                  raise ValueError('Unexpected badge host: '+host)
+              return subprocess.check_output(['curl','-fsSL','--proto','=https','--retry','3','--max-time','30',url])
+          
+          badges = {}
+          for page in range(1,51):
+              result = json.loads(fetch(f'{profile}/badges.json?page={page}&per_page=48'))
+              for b in result['data']:
+                  badges[str(uuid.UUID(b['id']))] = b
+              if not result.get('metadata',{}).get('next_page_url'):
+                  break
+          print('Public badges:',len(badges))
+          folder = Path('assets/credentials')
+          folder.mkdir(parents=True,exist_ok=True)
+          def save(name,body,w,h):
+              svg = f'<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 {w} {h}" width="{w}" height="{h}" font-family="Segoe UI,Arial,sans-serif">{body}</svg>'
+              path = folder/(name+'.svg')
+              path.write_text(svg)
+              return './'+str(path)
+          
+          heading = save('heading','''<defs><linearGradient id="g"><stop stop-color="#95132b"/><stop offset="1" stop-color="#e1ac28"/></linearGradient></defs><style>text{fill:#24292f}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style><path fill="url(#g)" d="M8 24h295v2H8z M657 24h295v2H657z"/><text x="480" y="32" font-size="22" font-weight="600" text-anchor="middle">Certifications &amp; Credentials</text>''',960,50)
+          start,end = '<!-- credly:start -->','<!-- credly:end -->'
+          lines = [start,f'<img width="100%" src="{heading}" alt="Certifications &amp; Credentials" />','']
+          for i,key in enumerate(['google ai essentials','generative ai essentials','front-end development with react','intermediate back-end development','google it support','prompt engineering']):
+              bid,b = next((id,b) for id,b in badges.items() if key in b['badge_template']['name'].lower())
+              title = b['badge_template']['name']
+              print(title)
+              data = fetch(b.get('image_url') or b['badge_template']['image_url'])
+              mime = 'png' if data.startswith(b'\x89PNG') else 'jpeg' if data.startswith(b'\xff\xd8') else 'webp' if data.startswith(b'RIFF') else None
+              if not mime:
+                  raise ValueError('Unsupported badge image')
+              art = base64.b64encode(data).decode()
+              parts = textwrap.wrap(title.replace('Certificate(v.3)','Certificate (v.3)'),29)
+              y = 49-10*(len(parts)-1)
+              body = f'<rect x="1" y="1" width="466" height="118" rx="11" fill="#111820" stroke="#46505c"/><image x="16" y="19" width="82" height="82" xlink:href="data:image/{mime};base64,{art}"/>'
+              for part in parts:
+                  body += f'<text x="114" y="{y}" font-weight="600" font-size="18" fill="#f0f6fc">{escape(part)}</text>'
+                  y += 21
+              body += f'<text x="114" y="{y+5}" font-size="15" fill="#acbbce">View credential on Credly ↗</text>'
+              path = save(f'card-{i+1}',body,468,120)
+              if i%2==0:
+                  lines.append('<p align="center">')
+              lines.append(f'  <a href="https://www.credly.com/badges/{bid}/public_url"><img src="{path}" width="48%" alt="{escape(title)}" /></a>')
+              if i%2:
+                  lines.extend(['</p>',''])
+          lines.extend([f'<p align="center"><a href="{profile}/badges">View all {len(badges)} credentials on Credly ↗</a></p>',end])
+          p = Path('README.md')
+          s = p.read_text()
+          block = '\n'.join(lines)
+          if start in s:
+              assert s.count(start)==s.count(end)==1
+              s = s[:s.index(start)]+block+s[s.index(end)+len(end):]
+          else:
+              marker = '---\n\n## 🌐 Connect With Me'
+              assert s.count(marker)==1
+              s = s.replace(marker,block+'\n\n'+marker)
+          p.write_text(s)
+          PY
+      - name: Publish changed cards
+        run: |
+          git add README.md assets/credentials
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh featured Credly credentials'
+          git push
