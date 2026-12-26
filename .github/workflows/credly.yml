@@ -49,11 +49,23 @@ jobs:
           heading = save('heading','''<defs><linearGradient id="g"><stop stop-color="#95132b"/><stop offset="1" stop-color="#e1ac28"/></linearGradient></defs><style>text{fill:#24292f}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style><path fill="url(#g)" d="M8 24h295v2H8z M657 24h295v2H657z"/><text x="480" y="32" font-size="22" font-weight="600" text-anchor="middle">Certifications &amp; Credentials</text>''',960,50)
           start,end = '<!-- credly:start -->','<!-- credly:end -->'
           lines = [start,f'<img width="100%" src="{heading}" alt="Certifications &amp; Credentials" />','']
+          academy = {
+              'agents and workflows': ('Agents and Workflows', 'f92eaa94-aacd-4a52-a7e4-87e75a97e151', '53a1d63e-1427-486b-aa84-c1e456a29da4/master_cached_image_20261221-31-7kmfxz.png'),
+              'applied ai foundations': ('Applied AI Foundations', 'be548267-46de-4308-aebe-a05afbec417f', '63f70f2e-fcd0-43ca-940e-294f0372b643/master_cached_image_20261221-32-qc21nf.png')
+          }
           for i,key in enumerate(['google it support','google ai essentials','generative ai essentials','agents and workflows','front-end development with react','applied ai foundations']):
-              bid,b = next((id,b) for id,b in badges.items() if key in b['badge_template']['name'].lower())
-              title = b['badge_template']['name']
-              print(title)
-              data = fetch(b.get('image_url') or b['badge_template']['image_url'])
+              if key in academy:
+                  title,uid,artwork = academy[key]
+                  link = 'https://www.credential.net/'+uid
+                  label = 'OpenAI Academy · View credential'
+                  data = fetch('https://images.credly.com/images/'+artwork)
+              else:
+                  bid,b = next((id,b) for id,b in badges.items() if key in b['badge_template']['name'].lower())
+                  title = b['badge_template']['name']
+                  print(title)
+                  data = fetch(b.get('image_url') or b['badge_template']['image_url'])
+                  link = 'https://www.credly.com/badges/'+bid+'/public_url'
+                  label = 'View credential on Credly'
               mime = 'png' if data.startswith(b'\x89PNG') else 'jpeg' if data.startswith(b'\xff\xd8') else 'webp' if data.startswith(b'RIFF') else None
               if not mime:
                   raise ValueError('Unsupported badge image')
@@ -64,14 +76,14 @@ jobs:
               for part in parts:
                   body += f'<text x="114" y="{y}" font-weight="600" font-size="18" fill="#f0f6fc">{escape(part)}</text>'
                   y += 21
-              body += f'<text x="114" y="{y+5}" font-size="15" fill="#acbbce">View credential on Credly ↗</text>'
+              body += f'<text x="114" y="{y+5}" font-size="15" fill="#acbbce">{label} ↗</text>'
               path = save(f'card-{i+1}',body,468,120)
               if i%2==0:
                   lines.append('<p align="center">')
-              lines.append(f'  <a href="https://www.credly.com/badges/{bid}/public_url"><img src="{path}" width="48%" alt="{escape(title)}" /></a>')
+              lines.append(f'  <a href="{link}"><img src="{path}" width="48%" alt="{escape(title)}" /></a>')
               if i%2:
                   lines.extend(['</p>',''])
-          lines.extend([f'<p align="center"><a href="{profile}/badges">View all {len(badges)} credentials on Credly ↗</a></p>',end])
+          lines.extend([f'<p align="center"><a href="{profile}">View full Credly profile ↗</a></p>',end])
           p = Path('README.md')
           s = p.read_text()
           block = '\n'.join(lines)
