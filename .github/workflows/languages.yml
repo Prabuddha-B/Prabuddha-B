@@ -1,0 +1,82 @@
+name: Profile languages
+on:
+  schedule:
+    - cron: '23 2 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/languages.yml']
+permissions:
+  contents: write
+concurrency: profile-languages
+jobs:
+  chart:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+      - name: Draw public repository language breakdown
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          from collections import Counter
+          from html import escape
+          from pathlib import Path
+          import subprocess, json
+          def api(path):
+              return json.loads(subprocess.check_output(['gh','api',path]))
+          totals = Counter()
+          for page in range(1,101):
+              repos = api(f'users/Prabuddha-B/repos?type=owner&per_page=100&page={page}')
+              for repo in repos:
+                  if not repo['fork'] and not repo['private'] and repo['name'].lower() != 'prabuddha-b':
+                      totals.update(api("repos/"+repo['full_name']+"/languages"))
+              if len(repos)<100:
+                  break
+          total = sum(totals.values())
+          if not total:
+              raise ValueError('No language data')
+          rows = totals.most_common()
+          if len(rows)>8:
+              rows = rows[:7]+[('Other',sum(v for _,v in rows[7:]))]
+          colors = ['58a6ff','f0883e','f778ba','e3b341','bc8cff','39c5cf','56d364','8b949e']
+          height = 108+34*((len(rows)+3)//4)
+          svg = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 {height}" width="960" height="{height}" font-family="Segoe UI,Arial,sans-serif">',
+              '<style>text{fill:#24292f}.muted{fill:#57606a}@media(prefers-color-scheme:dark){text{fill:#e6edf3}.muted{fill:#a4afbb}}</style>',
+              '<defs><linearGradient id="g"><stop stop-color="#7a0c1e"/><stop offset="1" stop-color="#d4a017"/></linearGradient><clipPath id="bar"><rect x="8" y="50" width="944" height="12" rx="6"/></clipPath></defs>',
+              '<path stroke="url(#g)" d="M8 21h342v1H8z M610 21h342v1H610z" fill="url(#g)"/>',
+              '<text x="480" y="28" font-size="21" font-weight="600" text-anchor="middle">Most Used Languages</text>']
+          x = 8
+          for i,(name,n) in enumerate(rows):
+              w = 944*n/total
+              color = colors[i]
+              a,b = 16+240*(i%4),94+34*(i//4)
+              svg.append(f'<rect clip-path="url(#bar)" x="{x:.3f}" y="50" width="{w:.3f}" height="12" fill="#{color}"/>')
+              x += w
+              svg.append(f'<circle cx="{a}" cy="{b-5}" r="5" fill="#{color}"/><text x="{a+13}" y="{b}" font-size="15">{escape(name)}</text><text x="{a+205}" y="{b}" class="muted" font-size="15" text-anchor="end">{n/total:.2%}</text>')
+          svg.append(f'<text x="480" y="{height-9}" class="muted" text-anchor="middle" font-size="13">Public repositories · By code size · Excludes forks and profile</text></svg>')
+          Path('assets').mkdir(exist_ok=True)
+          Path('assets/languages.svg').write_text('\n'.join(svg))
+          PY
+      - name: Install chart and contact line on initial setup
+        if: github.event_name == 'push'
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          p = Path('README.md')
+          s = p.read_text()
+          marker = '---\n\n## 🌐 Connect With Me'
+          if 'assets/languages.svg' not in s and s.count(marker)==1:
+              s = s.replace(marker,'<img width="100%" src="./assets/languages.svg" alt="Most used languages by code size across public repositories" />\n\n'+marker)
+          p.write_text(s.replace('Open to software engineering opportunities and collaboration.', 'Open to software engineering opportunities, AI research and technical collaboration.'))
+          PY
+          git add README.md
+      - name: Publish changed chart
+        run: |
+          git add assets/languages.svg
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh profile language breakdown'
+          git push
