@@ -49,7 +49,7 @@ jobs:
           heading = save('heading','''<defs><linearGradient id="g"><stop stop-color="#95132b"/><stop offset="1" stop-color="#e1ac28"/></linearGradient></defs><style>text{fill:#24292f}@media(prefers-color-scheme:dark){text{fill:#e6edf3}}</style><path fill="url(#g)" d="M8 24h295v2H8z M657 24h295v2H657z"/><text x="480" y="32" font-size="22" font-weight="600" text-anchor="middle">Certifications &amp; Credentials</text>''',960,50)
           start,end = '<!-- credly:start -->','<!-- credly:end -->'
           lines = [start,f'<img width="100%" src="{heading}" alt="Certifications &amp; Credentials" />','']
-          for i,key in enumerate(['google ai essentials','generative ai essentials','front-end development with react','intermediate back-end development','google it support','prompt engineering']):
+          for i,key in enumerate(['google it support','google ai essentials','generative ai essentials','agents and workflows','front-end development with react','applied ai foundations']):
               bid,b = next((id,b) for id,b in badges.items() if key in b['badge_template']['name'].lower())
               title = b['badge_template']['name']
               print(title)
