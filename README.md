@@ -104,13 +104,15 @@ Beyond technology, I am a national-level Black Belt Karate athlete and a Vishara
   <img src="./assets/icons/latex.svg" width="52" height="52" title="LaTeX" alt="LaTeX" />
 </p>
 
+<img width="100%" src="./assets/languages.svg" alt="Most used languages by code size across public repositories" />
+
 ---
 
 ## 🌐 Connect With Me
 
 <div align="center">
 
-<p>Open to software engineering opportunities and collaboration.</p>
+<p>Open to software engineering opportunities, AI research and technical collaboration.</p>
 <br />
 
 <a href="https://www.linkedin.com/in/prabuddhabandara"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>
