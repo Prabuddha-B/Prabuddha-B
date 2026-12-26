@@ -19,12 +19,18 @@ Beyond technology, I am a national-level Black Belt Karate athlete and a Vishara
 ---
 ## 🛠️ Tech Stack
 
-### 💻 Languages
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![C#](https://img.shields.io/badge/C%23-68217A?style=for-the-badge&logo=c-sharp&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<h3 align="center">Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="52" title="Java" alt="Java" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="52" title="Python" alt="Python" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="52" title="C++" alt="C++" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="52" title="C" alt="C" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="52" title="C#" alt="C#" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" title="JavaScript" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" title="TypeScript" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="https://skillicons.dev/icons?i=php&theme=dark" width="52" title="PHP" alt="PHP" />
+</p>
 
 ---
 
