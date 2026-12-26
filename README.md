@@ -22,53 +22,89 @@ Beyond technology, I am a national-level Black Belt Karate athlete and a Vishara
 <h3 align="center">Programming Languages</h3>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=java&theme=dark" width="52" title="Java" alt="Java" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=py&theme=dark" width="52" title="Python" alt="Python" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cpp&theme=dark" width="52" title="C++" alt="C++" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=c&theme=dark" width="52" title="C" alt="C" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=cs&theme=dark" width="52" title="C#" alt="C#" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=js&theme=dark" width="52" title="JavaScript" alt="JavaScript" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=ts&theme=dark" width="52" title="TypeScript" alt="TypeScript" />&nbsp;&nbsp;
-  <img src="https://skillicons.dev/icons?i=php&theme=dark" width="52" title="PHP" alt="PHP" />
+  <img src="./assets/icons/java.svg" width="52" height="52" title="Java" alt="Java" />&nbsp;&nbsp;
+  <img src="./assets/icons/python.svg" width="52" height="52" title="Python" alt="Python" />&nbsp;&nbsp;
+  <img src="./assets/icons/cpp.svg" width="52" height="52" title="C++" alt="C++" />&nbsp;&nbsp;
+  <img src="./assets/icons/c.svg" width="52" height="52" title="C" alt="C" />&nbsp;&nbsp;
+  <img src="./assets/icons/cs.svg" width="52" height="52" title="C#" alt="C#" />&nbsp;&nbsp;
+  <img src="./assets/icons/javascript.svg" width="52" height="52" title="JavaScript" alt="JavaScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/typescript.svg" width="52" height="52" title="TypeScript" alt="TypeScript" />&nbsp;&nbsp;
+  <img src="./assets/icons/php.svg" width="52" height="52" title="PHP" alt="PHP" />&nbsp;&nbsp;
+  <img src="./assets/icons/r.svg" width="52" height="52" title="R" alt="R" />
+</p>
+
+<h3 align="center">AI, Machine Learning &amp; Data Science</h3>
+
+<p align="center">
+  <img src="./assets/icons/pytorch.svg" width="52" height="52" title="PyTorch" alt="PyTorch" />&nbsp;&nbsp;
+  <img src="./assets/icons/keras.svg" width="52" height="52" title="Keras" alt="Keras" />&nbsp;&nbsp;
+  <img src="./assets/icons/scikitlearn.svg" width="52" height="52" title="Scikit-learn" alt="Scikit-learn" />&nbsp;&nbsp;
+  <img src="./assets/icons/xgboost.svg" width="52" height="52" title="XGBoost" alt="XGBoost" />&nbsp;&nbsp;
+  <img src="./assets/icons/huggingface.svg" width="52" height="52" title="Hugging Face" alt="Hugging Face" />&nbsp;&nbsp;
+  <img src="./assets/icons/langchain.svg" width="52" height="52" title="LangChain" alt="LangChain" />&nbsp;&nbsp;
+  <img src="./assets/icons/langgraph.svg" width="52" height="52" title="LangGraph" alt="LangGraph" />&nbsp;&nbsp;
+  <img src="./assets/icons/numpy.svg" width="52" height="52" title="NumPy" alt="NumPy" />&nbsp;&nbsp;
+  <img src="./assets/icons/pandas.svg" width="52" height="52" title="Pandas" alt="Pandas" />&nbsp;&nbsp;
+  <img src="./assets/icons/matplotlib.svg" width="52" height="52" title="Matplotlib" alt="Matplotlib" />&nbsp;&nbsp;
+  <img src="./assets/icons/opencv.svg" width="52" height="52" title="OpenCV" alt="OpenCV" />
+</p>
+
+<h3 align="center">Backend &amp; Databases</h3>
+
+<p align="center">
+  <img src="./assets/icons/spring.svg" width="52" height="52" title="Spring Framework" alt="Spring Framework" />&nbsp;&nbsp;
+  <img src="./assets/icons/hibernate.svg" width="52" height="52" title="Hibernate" alt="Hibernate" />&nbsp;&nbsp;
+  <img src="./assets/icons/nodejs.svg" width="52" height="52" title="Node.js" alt="Node.js" />&nbsp;&nbsp;
+  <img src="./assets/icons/flask.svg" width="52" height="52" title="Flask" alt="Flask" />&nbsp;&nbsp;
+  <img src="./assets/icons/maven.svg" width="52" height="52" title="Apache Maven" alt="Apache Maven" />&nbsp;&nbsp;
+  <img src="./assets/icons/postgresql.svg" width="52" height="52" title="PostgreSQL" alt="PostgreSQL" />&nbsp;&nbsp;
+  <img src="./assets/icons/mysql.svg" width="52" height="52" title="MySQL" alt="MySQL" />&nbsp;&nbsp;
+  <img src="./assets/icons/mongodb.svg" width="52" height="52" title="MongoDB" alt="MongoDB" />&nbsp;&nbsp;
+  <img src="./assets/icons/microsoftsqlserver.svg" width="52" height="52" title="Microsoft SQL Server" alt="Microsoft SQL Server" />
+</p>
+
+<h3 align="center">Frontend &amp; Web Technologies</h3>
+
+<p align="center">
+  <img src="./assets/icons/react.svg" width="52" height="52" title="React" alt="React" />&nbsp;&nbsp;
+  <img src="./assets/icons/redux.svg" width="52" height="52" title="Redux" alt="Redux" />&nbsp;&nbsp;
+  <img src="./assets/icons/html.svg" width="52" height="52" title="HTML5" alt="HTML5" />&nbsp;&nbsp;
+  <img src="./assets/icons/css.svg" width="52" height="52" title="CSS3" alt="CSS3" />&nbsp;&nbsp;
+  <img src="./assets/icons/tailwindcss.svg" width="52" height="52" title="Tailwind CSS" alt="Tailwind CSS" />&nbsp;&nbsp;
+  <img src="./assets/icons/bootstrap.svg" width="52" height="52" title="Bootstrap" alt="Bootstrap" />
+</p>
+
+<h3 align="center">Computer Graphics &amp; Embedded Systems</h3>
+
+<p align="center">
+  <img src="./assets/icons/opengl.svg" width="52" height="52" title="OpenGL" alt="OpenGL" />&nbsp;&nbsp;
+  <img src="./assets/icons/webgl.svg" width="52" height="52" title="WebGL" alt="WebGL" />&nbsp;&nbsp;
+  <img src="./assets/icons/arduino.svg" width="52" height="52" title="Arduino" alt="Arduino" />&nbsp;&nbsp;
+  <img src="./assets/icons/raspberrypi.svg" width="52" height="52" title="Raspberry Pi" alt="Raspberry Pi" />
+</p>
+
+<h3 align="center">Development &amp; DevOps</h3>
+
+<p align="center">
+  <img src="./assets/icons/git.svg" width="52" height="52" title="Git" alt="Git" />&nbsp;&nbsp;
+  <img src="./assets/icons/github.svg" width="52" height="52" title="GitHub" alt="GitHub" />&nbsp;&nbsp;
+  <img src="./assets/icons/docker.svg" width="52" height="52" title="Docker" alt="Docker" />&nbsp;&nbsp;
+  <img src="./assets/icons/githubactions.svg" width="52" height="52" title="GitHub Actions" alt="GitHub Actions" />&nbsp;&nbsp;
+  <img src="./assets/icons/postman.svg" width="52" height="52" title="Postman" alt="Postman" />&nbsp;&nbsp;
+  <img src="./assets/icons/idea.svg" width="52" height="52" title="IntelliJ IDEA" alt="IntelliJ IDEA" />&nbsp;&nbsp;
+  <img src="./assets/icons/vscode.svg" width="52" height="52" title="Visual Studio Code" alt="Visual Studio Code" />
+</p>
+
+<h3 align="center">Creative &amp; Documentation Tools</h3>
+
+<p align="center">
+  <img src="./assets/icons/photoshop.svg" width="52" height="52" title="Adobe Photoshop" alt="Adobe Photoshop" />&nbsp;&nbsp;
+  <img src="./assets/icons/premiere.svg" width="52" height="52" title="Adobe Premiere Pro" alt="Adobe Premiere Pro" />&nbsp;&nbsp;
+  <img src="./assets/icons/lightroom.svg" width="52" height="52" title="Adobe Lightroom" alt="Adobe Lightroom" />&nbsp;&nbsp;
+  <img src="./assets/icons/latex.svg" width="52" height="52" title="LaTeX" alt="LaTeX" />
 </p>
 
 ---
-
-### ⚙️ Backend & Frameworks
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
-![Spring MVC](https://img.shields.io/badge/Spring_MVC-6DB33F?style=for-the-badge)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=for-the-badge&logo=apache-maven&logoColor=white)
-
----
-
-### 🌐 Frontend
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Thymeleaf](https://img.shields.io/badge/Thymeleaf-005F0F?style=for-the-badge)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white)
-
----
-
-### 🗄️ Database & Tools
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white)
-
----
-
-
-### 🤖 AI, Data Science & Computer Vision
-![OpenCV](https://img.shields.io/badge/OpenCV-27338e?style=for-the-badge&logo=opencv&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
-![Image Processing](https://img.shields.io/badge/Image_Processing-4B8BBE?style=for-the-badge)
-![Computer Vision](https://img.shields.io/badge/Computer_Vision-5C2D91?style=for-the-badge)
-
----
-
 
 ## 🌐 Connect With Me
 
