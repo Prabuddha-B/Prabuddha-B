@@ -1,8 +1,16 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7A0C1E,100:D4A017&height=120&section=header" alt="" />
 
-# Hello, I'm Prabuddha Bandara
+<h3 align="center">Prabuddha Bandara</h3>
 
-### Computer Science Undergraduate | Enterprise Software Engineering Enthusiast 
+<p align="center">
+  <strong>Computer Science (Honours) Undergraduate</strong>
+</p>
+
+<p align="center">
+  Software Engineering &nbsp;•&nbsp; AI &amp; Machine Learning &nbsp;•&nbsp; Intelligent Systems
+</p>
+
+---
 
 I am a Computer Science (Honours) undergraduate at the **University of Peradeniya** with a strong passion for enterprise software engineering, backend systems, workflow automation, AI-driven technologies, and scalable application architecture.
 
