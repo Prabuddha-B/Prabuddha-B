@@ -1,13 +1,13 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,55:7A0C1E,100:D4A017&height=120&section=header" alt="" />
 
-<h3 align="center">Prabuddha Bandara</h3>
-
 <p align="center">
-  <strong>Computer Science (Honours) Undergraduate</strong>
+  <img src="./prabuddha-bandara.svg" width="440" alt="Prabuddha Bandara" />
 </p>
 
+<h3 align="center">Computer Science (Honours) Undergraduate</h3>
+
 <p align="center">
-  Software Engineering &nbsp;•&nbsp; AI &amp; Machine Learning &nbsp;•&nbsp; Intelligent Systems
+  <strong>Software Engineering &nbsp;•&nbsp; AI &amp; Machine Learning &nbsp;•&nbsp; Intelligent Systems</strong>
 </p>
 
 ---
